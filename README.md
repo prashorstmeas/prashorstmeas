@@ -1,29 +1,27 @@
-# Prashorst (Eric) Meas
+# Hi, I'm Prashorst (Eric) Meas
 
-**Health Data Scientist & Bioinformatician** · Melbourne, Australia
+I'm a health data scientist based in Melbourne, Australia, completing my Master of Health Data Analytics at Monash University (2024–2026).
 
-Master of Health Data Analytics (Monash University, 2024–2026), specialising in bioinformatics for longevity and ageing research, survival and causal modelling, and basal cognition.
+Most of my work sits at the intersection of **biology, data, and ageing**—using health data and computer simulations to better understand why we age, how living systems keep themselves healthy, and how thoughtful software can support patients and carers.
 
-Live interactive portfolio (six live scientific specimens, zero static screenshots): **[prashorstmeas.github.io](https://prashorstmeas.github.io/)**
+You can explore interactive versions of my projects on my website: **[prashorstmeas.github.io](https://prashorstmeas.github.io/)**
 
-## Selected Repositories
+## What I've been building
 
-| Repository | Focus | Stack |
-|---|---|---|
-| [`longevity-multiomics`](https://github.com/prashorstmeas/longevity-multiomics) | Genome-wide multi-omics integration (Open Targets L2G GWAS, GTEx v8, 11 DNAm clocks + EWAS, SomaScan/UKB proteomics, gnomAD v4.1, text-mining-free STRING v12 RWR) to prioritise novel human longevity genes | Python (`uv`), scikit-learn, SciPy, PyArrow |
-| [`ageing-cohort`](https://github.com/prashorstmeas/ageing-cohort) | Reproducible *in silico* cohort study auditing Pio-Lopez, Hartl & Levin (2025): Neural Cellular Automata, Kaplan–Meier & Cox proportional hazards, confounding-by-indication DAGs, and cell-state clustering | Python (`uv`), NumPy, lifelines, pytest |
-| [`vitae`](https://github.com/prashorstmeas/vitae) | Multi-scale human biology lifecycle simulator from conception to senescence: 7 coupled organ systems, cellular hallmarks of ageing, live Lead-II ECG, and Blender `bpy` + Three.js PBR anatomy | JavaScript, Three.js, Blender `bpy`, Node.js |
-| [`primordium`](https://github.com/prashorstmeas/primordium) & [`luca-a-living-universe`](https://github.com/prashorstmeas/luca-a-living-universe) | Deterministic hydrothermal-vent origin-of-life simulation (bit-exact Python ↔ Godot 4.7 parity, phylogeny/Newick export, counterfactual twins) and 5-epoch evolutionary strategy game | Python (`uv`), Godot 4.7 (GDScript), Canvas 2D |
-| [`aphasia-aid`](https://github.com/prashorstmeas/aphasia-aid) | Local-first PWA communication board, adaptive speech practice, on-device MediaPipe gesture/expression cues, and AI conversation companion for people with aphasia | TypeScript, React 19, Vite, IndexedDB, Express |
-| [`Personal-Knowledge-Management`](https://github.com/prashorstmeas/Personal-Knowledge-Management) | Local-first Obsidian-compatible Markdown vault with bidirectional `[[wiki-links]]`, linked mentions, and the agent-curated LLM Wiki workflow (`Ingest · Query · Lint`) | TypeScript, React, Vite, Express |
+- **[Longevity Genes (`longevity-multiomics`)](https://github.com/prashorstmeas/longevity-multiomics)** — Brings together large public studies of human DNA, tissues, and blood proteins to spot overlooked genes that may play a role in healthy ageing and longer life.
+- **[Testing a Theory of Ageing (`ageing-cohort`)](https://github.com/prashorstmeas/ageing-cohort)** — Rebuilds a published computer simulation of how tissues age, runs virtual organisms through fair, controlled trials, and checks which parts of the original theory actually hold up.
+- **[VITAE (`vitae`)](https://github.com/prashorstmeas/vitae)** · **[Try it live ↗](https://prashorstmeas.github.io/vitae/)** — An interactive 3D journey through the human lifespan, from a single cell to old age, showing how major organs, heartbeats, and health risks change over time.
+- **[Primordium](https://github.com/prashorstmeas/primordium) & [LUCA: A Living Universe](https://github.com/prashorstmeas/luca-a-living-universe)** · **[Play in browser ↗](https://prashorstmeas.github.io/luca-a-living-universe/)** — Two evolution games and simulations exploring how simple early life adapts and branches over time—one focused on early cells surviving around deep-sea vents, and another spanning five stages of life across whole worlds.
+- **[Aphasia Aid (`aphasia-aid`)](https://github.com/prashorstmeas/aphasia-aid)** · **[Try it live ↗](https://prashorstmeas.github.io/aphasia-aid/)** — A private, offline-friendly communication and speech-practice app for people with aphasia (language difficulties, often after a stroke) and the therapists or family members supporting them.
+- **[Personal Knowledge Management (`Personal-Knowledge-Management`)](https://github.com/prashorstmeas/Personal-Knowledge-Management)** — A simple, private note-taking tool stored as plain files on your own computer, designed to connect related notes and ideas over time.
 
-## Methods & Toolchain
+## What I care about in my work
 
-- **Bioinformatics & Longevity Genomics:** Multi-omics integration, GWAS L2G fine-mapping, eQTL colocalisation, DNAm clocks & EWAS, interactome propagation, phylogenetics
-- **Biostatistics & Epidemiology:** Survival analysis (Kaplan–Meier, Cox PH, Schoenfeld diagnostics), causal inference & confounding audits, positive-unlabelled and group-held-out machine learning
-- **Reproducible Engineering:** Python (`uv`, pytest, ruff), R / Quarto, TypeScript / React / Vite, Godot 4.7, GitHub Actions CI
+- **Healthy ageing and longevity:** Looking for meaningful patterns across biological data to understand what helps people stay healthier for longer.
+- **Careful, honest testing:** Checking whether scientific claims and models genuinely hold up when tested properly, including sharing what *didn't* work.
+- **Privacy-respecting health tools:** Building clear visualisations and practical apps that keep sensitive personal data on the user's own device.
 
-## Links
+## Get in touch
 
-- Portfolio: [prashorstmeas.github.io](https://prashorstmeas.github.io/)
+- Website & interactive demos: [prashorstmeas.github.io](https://prashorstmeas.github.io/)
 - Email: `measprashorst@gmail.com`
